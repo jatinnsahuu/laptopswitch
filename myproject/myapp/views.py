@@ -1,5 +1,6 @@
 from django.shortcuts import render
-
+import os 
+from dotenv import load_dotenv
 # Create your views here.
 def base(request):
     return render(request, 'myapp/base.html')
@@ -14,4 +15,4 @@ def signup(request):
     return render(request, 'myapp/signup.html')
 
 def message(request):
-    return render(request,'message')
+    return render(request,'myapp/message.html')
